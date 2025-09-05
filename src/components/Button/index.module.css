@@ -1,0 +1,24 @@
+.btn{
+  background: #333;
+  outline: none;
+  border: none;
+  color: #fff;
+}
+.btn-warning{
+  color: #fff;
+  background: rgb(175, 175, 6);
+  outline: none;
+  border: none;
+}
+.btn_error{
+  color: #fff;
+  background: red;
+  outline: none;
+  border: none;
+}
+.btnPrimary{
+  color: #fff;
+  background: rgb(46, 46, 164);
+  outline: none;
+  border: none;
+}

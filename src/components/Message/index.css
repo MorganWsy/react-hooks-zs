@@ -1,0 +1,12 @@
+.message {
+  width: 160px;
+  height: 30px;
+  line-height: 30px;
+  position: fixed;
+  top: 10px;
+  left: 50%;
+  transform: translateX(-50%);
+  background-color: #bfa;
+  text-align: center;
+  border-radius: 5px;
+}
